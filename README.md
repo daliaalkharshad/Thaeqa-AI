@@ -137,34 +137,6 @@ Input and output security are Python nodes, not agents. No coordinator agent is 
 %pip -q install "langgraph>=1,<2" "langchain-groq>=1,<2" requests scikit-learn pandas
 ```
 
-Never put API keys in the code or enter confidential information.
-
-## How to Run
-
-1. In Step 3, set `RUN_LIVE_TESTS = True`.
-2. Run all cells in order.
-3. Run your own request:
-
-```python
-reader = {
-    "age": 15,
-    "genre": "Fantasy",
-    "reading_level": "beginner",   # beginner / intermediate / advanced / any
-    "interests": "Magic and friendship",
-    "max_pages": 300,              # optional
-    "avoid_content": "Strong profanity",
-    "values": "Respect my Islamic values",
-    "book_title": "",              # blank = discover
-    "book_author": "",             # optional
-    "request": ""                  # optional
-}
-result = run_mybook(reader)
-```
-
-Or collect the fields interactively with `reader = enter_reader()`.
-
-**Without API keys:** keep `RUN_LIVE_TESTS = False`. Input validation, injection blocking and the controlled tests in Step 15 still run.
-
 ## Limitations
 
 - Classroom prototype; the model can still make mistakes or miss spoilers.
