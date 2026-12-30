@@ -2,8 +2,7 @@
   <img src="assets/logo.svg" alt="ذائقة logo" width="480">
 </p>
 
-# ذائقة (Tha'iqa) — myBook AI
-
+# ذائقة (Tha'iqa)
 A multi-agent AI assistant that helps readers find books, checks whether a title may suit the reader's age, and gives a short spoiler-free overview.
 
 ## Project Overview
