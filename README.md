@@ -152,3 +152,6 @@ Input and output security are Python nodes, not agents. No coordinator agent is 
 - Structured output validation (for example, Pydantic).
 - Human-labelled evaluation for accuracy and spoilers.
 - Saved reader preferences and feedback, with consent.
+
+## Important Links:
+- SDAIA Academy:  https://github.com/SDAIAAcademy
