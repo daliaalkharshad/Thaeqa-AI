@@ -17,7 +17,13 @@ st.markdown("""<style>
 .logo {display:block; margin:0 auto; width:min(100%,420px)}
 .result {overflow-wrap:anywhere;
          background:#fff; border-inline-start:5px solid #D9A441; border-radius:8px; padding:20px; line-height:1.7}
-</style>""", unsafe_allow_html=True)
+         background:#fff; border-inline-start:5px solid #D9A441; border-radius:8px; padding:20px; line-height:1.7}
+.stApp {background:#F8F1E7; color:#2B1A1F}
+.stApp p, .stApp label {color:#2B1A1F}
+.stApp input, .stApp textarea {background:#fff; color:#2B1A1F}
+.stApp [data-testid="stFormSubmitButton"] button {background:#5A1E2E}
+.stApp [data-testid="stFormSubmitButton"] button p {color:#fff}
+</style>""", unsafe_allow_html=True)</style>""", unsafe_allow_html=True)
 
 logo = base64.b64encode((Path(__file__).parent / "assets" / "logo.svg").read_bytes()).decode()
 st.markdown(f'<img class="logo" alt="Tha’iqa" src="data:image/svg+xml;base64,{logo}">', unsafe_allow_html=True)
