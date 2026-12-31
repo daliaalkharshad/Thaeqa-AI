@@ -11,23 +11,20 @@ import thaiqa_core as core
 st.set_page_config(page_title="Tha'iqa", page_icon="📖", layout="centered")
 
 st.markdown("""<style>
-@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
-.stApp, .stApp p, .stApp label, .stApp input, .stApp textarea, .stApp button {font-family:'Tajawal',sans-serif}
+.stApp, [data-testid="stHeader"] {background:#F8F1E7}
+.stApp, .stApp h1, .stApp p, .stApp label, .stApp span, .stApp summary {color:#2B1A1F !important}
+.stApp input, .stApp textarea, .stApp [data-baseweb="input"], .stApp [data-baseweb="base-input"],
+.stApp [data-baseweb="textarea"], .stApp [data-baseweb="select"] > div, .stApp button {
+    background:#fff !important; color:#2B1A1F !important}
+.stApp input::placeholder, .stApp textarea::placeholder {color:#7A5560 !important}
+[data-baseweb="popover"] ul, [data-baseweb="popover"] li {background:#fff !important; color:#2B1A1F !important}
+.stApp [data-testid="stFormSubmitButton"] button {background:#5A1E2E !important}
+.stApp [data-testid="stFormSubmitButton"] button p {color:#fff !important}
 .block-container {max-width:760px}
 .logo {display:block; margin:0 auto; width:min(100%,420px)}
-.result {overflow-wrap:anywhere;
-         background:#fff; border-inline-start:5px solid #D9A441; border-radius:8px; padding:20px; line-height:1.7}
-         background:#fff; border-inline-start:5px solid #D9A441; border-radius:8px; padding:20px; line-height:1.7}
-.stApp {background:#F8F1E7; color:#2B1A1F}
-.stApp p, .stApp label {color:#2B1A1F}
-.stApp input, .stApp textarea {background:#fff; color:#2B1A1F}
-.stApp [data-testid="stFormSubmitButton"] button {background:#5A1E2E}
-.stApp [data-testid="stFormSubmitButton"] button p {color:#fff}
+.result {overflow-wrap:anywhere; background:#fff; border-left:5px solid #D9A441;
+         border-radius:8px; padding:20px; line-height:1.7}
 </style>""", unsafe_allow_html=True)
-
-logo = base64.b64encode((Path(__file__).parent / "assets" / "logo.svg").read_bytes()).decode()
-st.markdown(f'<img class="logo" alt="Tha’iqa" src="data:image/svg+xml;base64,{logo}">', unsafe_allow_html=True)
-st.write("Discover your next book, or check whether a specific one suits you, without spoilers.")
 
 
 def secret(name):
