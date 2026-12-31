@@ -23,7 +23,7 @@ st.markdown("""<style>
 .stApp input, .stApp textarea {background:#fff; color:#2B1A1F}
 .stApp [data-testid="stFormSubmitButton"] button {background:#5A1E2E}
 .stApp [data-testid="stFormSubmitButton"] button p {color:#fff}
-</style>""", unsafe_allow_html=True)</style>""", unsafe_allow_html=True)
+</style>""", unsafe_allow_html=True)
 
 logo = base64.b64encode((Path(__file__).parent / "assets" / "logo.svg").read_bytes()).decode()
 st.markdown(f'<img class="logo" alt="Tha’iqa" src="data:image/svg+xml;base64,{logo}">', unsafe_allow_html=True)
