@@ -32,7 +32,7 @@ A multi-agent AI assistant that helps readers find books, checks whether a title
 ├── README.md
 ├── assets/
 │   └── logo.svg
-└── myBook_AI_Simple2.ipynb
+└── Tha'iqa_Agentic_AI_Project.ipynb
 ```
 
 Inside the notebook:
